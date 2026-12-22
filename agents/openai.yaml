@@ -1,0 +1,4 @@
+interface:
+  display_name: "销售需求调研"
+  short_description: "准备客户访谈，分析销售纪要、合格线索成本与试点验收条件"
+  default_prompt: "请用 $sales-discovery 分析这份客户纪要，给出推进建议、成本基线和优先追问。"
